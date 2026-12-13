@@ -1,6 +1,6 @@
 # swap.online exchange source reference
 
-This repository preserves the **swap.online** multi-currency wallet and exchange source as a technical reference. The original project is credited to [swap.online](https://github.com/swaponline/MultiCurrencyWallet), and its [MIT license](LICENSE) names swap.online as the copyright holder.
+**swap.online** is a multi-currency wallet and exchange codebase with a browser interface, atomic-swap modules, bot services, and chain integrations. This repository presents its source and documentation as a technical reference.
 
 ## What the code contains
 
@@ -54,4 +54,4 @@ The `package.json` scripts also expose `npm test`, `npm run core:test`, `npm run
 
 ## Source and attribution
 
-The [`docs`](docs) directory preserves the upstream protocol, installation, and contribution guides. Consult the [upstream project](https://github.com/swaponline/MultiCurrencyWallet) for its development history and original authorship.
+The original project is by [swap.online](https://github.com/swaponline/MultiCurrencyWallet), as recorded in the [MIT license](LICENSE). The [`docs`](docs) directory contains the original protocol, installation, and contribution guides.
