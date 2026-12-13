@@ -1,4 +1,10 @@
-﻿[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+<!-- profile-project-panel -->
+<img src="assets/project-overview.png" alt="swap.online Source Copy: A copy of swap.online exchange source with application code, docs, tests, and build files. No independent deployment or modification is claimed." width="1200">
+
+<details>
+<summary>Original documentation</summary>
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Deploy to swaponline.github.io](https://github.com/swaponline/MultiCurrencyWallet/workflows/Deploy%20to%20swaponline.github.io/badge.svg)
 [![About SWAP token](https://img.shields.io/badge/ERC20-SWAP-green)](https://github.com/swaponline/MultiCurrencyWallet/blob/master/docs/SWAPTOKEN.md)
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
@@ -74,3 +80,4 @@ Developer? Start with [ONBOARDING](https://github.com/swaponline/MultiCurrencyWa
 
 Any questions [are welcome](https://t.me/swaponline)
 
+</details>
