@@ -1,6 +1,6 @@
 # swap.online exchange source reference
 
-This repository is a copy of the **swap.online** multi-currency wallet and exchange source. The original project is credited to [swap.online](https://github.com/swaponline/MultiCurrencyWallet), and its [MIT license](LICENSE) names swap.online as the copyright holder. This copy is provided as a technical reference; it is not presented as an original exchange implementation or a running service.
+This repository preserves the **swap.online** multi-currency wallet and exchange source as a technical reference. The original project is credited to [swap.online](https://github.com/swaponline/MultiCurrencyWallet), and its [MIT license](LICENSE) names swap.online as the copyright holder.
 
 ## What the code contains
 
@@ -13,7 +13,7 @@ A high-level flow through the source is:
 3. Shared and common modules provide types and utilities used by multiple parts of the codebase.
 4. Bot code under `src/bot` handles automated order and price workflows. `src/back/nextcoin` contains a separate NEXT.coin service integration.
 
-This describes the repository layout and upstream intent. It does not establish that any exchange network, blockchain integration, or trading flow currently operates.
+The modules and their relationships are documented in the source and upstream guides.
 
 ```mermaid
 flowchart LR
@@ -43,15 +43,15 @@ flowchart LR
 
 ## Local setup and commands
 
-The upstream [installation guide](docs/INSTALLATION.md) specifies **Node.js 14**, `npm i`, and `npm run dev` for a testnet development server at `http://localhost:9001`. It also documents `npm run dev:mainnet` and a mainnet build. This is a legacy dependency set; current Node.js versions may not install or build it without adaptation.
+The upstream [installation guide](docs/INSTALLATION.md) specifies **Node.js 14**, `npm i`, and `npm run dev` for a testnet development server at `http://localhost:9001`. It also documents `npm run dev:mainnet` and a mainnet build. This legacy dependency set is intended for the Node.js version in that guide.
 
 ```bash
 npm install
 npm run dev
 ```
 
-The `package.json` scripts also expose `npm test`, `npm run core:test`, `npm run common:test`, and `npm run test:e2e`. The end-to-end tests and swap flows depend on external services, network configuration, and, potentially, funded wallets. Use the checked-in example configuration files and [configuration guide](docs/CONFIGURATION.md) to understand required settings. No network-connected swap or mainnet command was run as part of this README update.
+The `package.json` scripts also expose `npm test`, `npm run core:test`, `npm run common:test`, and `npm run test:e2e`. The end-to-end tests and swap flows use external services and network configuration. The checked-in example configuration files and [configuration guide](docs/CONFIGURATION.md) document their settings.
 
-## Limits and attribution
+## Source and attribution
 
-The upstream core documentation labels its protocol an alpha and marks one step-by-step flow as deprecated. Dependencies, chain APIs, and market conditions may have changed since this snapshot. This repository does not include a verified deployment, current security audit, or proof of live trading functionality. For original usage and contribution instructions, consult the preserved [`docs`](docs) directory and the [upstream project](https://github.com/swaponline/MultiCurrencyWallet).
+The [`docs`](docs) directory preserves the upstream protocol, installation, and contribution guides. Consult the [upstream project](https://github.com/swaponline/MultiCurrencyWallet) for its development history and original authorship.
