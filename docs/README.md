@@ -1,5 +1,5 @@
 <!-- profile-project-panel -->
-<img src="assets/project-overview.png" alt="swap.online Source Copy: A copy of swap.online exchange source with application code, docs, tests, and build files. No independent deployment or modification is claimed." width="1200">
+<img src="assets/project-overview.png" alt="swap.online Exchange: React and TypeScript source for a cryptocurrency exchange interface." width="1200">
 
 <details>
 <summary>Original documentation</summary>
