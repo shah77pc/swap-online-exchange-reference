@@ -15,6 +15,19 @@ A high-level flow through the source is:
 
 This describes the repository layout and upstream intent. It does not establish that any exchange network, blockchain integration, or trading flow currently operates.
 
+```mermaid
+flowchart LR
+    Browser["Browser wallet and exchange UI<br/>src/front"]
+    Core["Swap flows and orders<br/>src/core"]
+    Shared["Shared modules<br/>src/common"]
+    Bot["Automated order workflows<br/>src/bot"]
+    Config["Environment configuration<br/>src/front/config"]
+    Browser --> Core
+    Browser --> Config
+    Core --> Shared
+    Bot --> Core
+```
+
 ## Source map
 
 | Path | Role |
