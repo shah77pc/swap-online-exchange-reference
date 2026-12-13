@@ -1,123 +1,63 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-type" content="text/html; charset=utf-8"/>
-  <title>Swap.Online - Cryptocurrency Wallet with Atomic Swap Exchange</title>
-
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta property="og:image" content="https://screenshots.wpmix.net/chrome_2019-03-28_18-55-506746c4c5-44e6-4bb5-89cb-52ce8fabcedf.png">
-  <link rel="stylesheet" href="https://swap.online/dist/css/bootstrap.min.css" />
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/all.css" integrity="sha384-lKuwvrZot6UHsBSfcMvOkWwlCMgc0TaWr+30HWe3a4ltaBwTZhyTEggF5tJv8tbt" crossorigin="anonymous">
-
-  <meta property="og:url" content="https://swap.online">
-
-  <!-- Google Analytics -->
-  <script>
-    const isMainDomain = window.location.hostname === 'swap.online';
-    const isExtension = window.location.hostname === 'jbhhiineefefhcaoocmnkbmgfjbhninc';
-
-    if (isMainDomain || isExtension) {
-      const gtagScript = document.createElement('script');
-      var gtagId;
-
-      if (isMainDomain) {
-        gtagId = 'GTM-WK72GSV';
-      }
-
-      if (isExtension) {
-        gtagId = 'GTM-PJH52QL';
-      }
-
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + gtagId;
-
-      document.head.appendChild(gtagScript);
-
-      window.dataLayer = window.dataLayer || [];
-
-      window.gtag = function() {
-        window.dataLayer.push(arguments);
-      }
-
-      gtag('js', new Date());
-      gtag('config', gtagId);
-
-
-    }
-
-  </script>
-  <!-- /Google Analytics -->
-
-  <style>@keyframes loader1{0%{opacity:0;transform:translate3d(25%,-50%,0) rotateY(-77deg)}30%{opacity:1}60%{opacity:1;transform:translate3d(-15%,-50%,0) rotateY(-37deg)}75%{opacity:0}100%{opacity:0;transform:translate3d(-15%,-50%,0) rotateY(-37deg)}}@keyframes loader2{0%{opacity:0;transform:translate3d(20%,-50%,0) rotateY(-107deg)}30%{opacity:1}60%{opacity:1;transform:translate3d(-60%,-50%,0) rotateY(-57deg)}75%{opacity:0}100%{opacity:0;transform:translate3d(-60%,-50%,0) rotateY(-57deg)}}@keyframes loader3{0%{opacity:0;transform:translate3d(50%,-50%,0)}30%{opacity:1}60%{opacity:1;transform:translate3d(0,-50%,0)}75%{opacity:0}100%{opacity:0;transform:translate3d(0,-50%,0)}}.overlay{display:flex;justify-content:center;align-items:center;flex-direction:column;background-color:white;position:fixed;top:0;left:0;right:0;bottom:0;z-index:1000}.loader{width:100px;height:100px;perspective:60px;perspective-origin:7% 57%;margin:auto}.loader.small{width:50px;height:50px;-webkit-perspective:30px;perspective:30px}.loader1,.loader2,.loader3{position:absolute;opacity:0;will-change:transform,opacity}.loader1:first-child,.loader2:first-child,.loader3:first-child{margin-left:0}.loader1{width:28%;height:80%;background:linear-gradient(#6829df,#5124d5);left:0;top:50%;transform:translate3d(25%,-50%,0) rotateY(-77deg);animation:loader1 1.6s infinite}.loader2{width:20%;height:63%;background:linear-gradient(#702be1,#623ad9);left:48%;top:50%;transform:translate3d(20%,-50%,0) rotateY(-107deg);animation:loader2 1.6s infinite;animation-delay:0.2s}.loader3{width:28%;height:33%;right:0;top:47%;overflow:hidden;transform:translate3d(50%,-50%,0);animation:loader3 1.6s infinite;animation-delay:0.4s}.loader3::after{content:"";display:block;width:100%;height:140%;background:linear-gradient(155deg,#802cf6,#5023d5);position:absolute;top:0;left:0;transform:translate3d(-37%,-37%,0) rotate(40deg)}.text{margin-top:20px;font-size:16px;top:65%;text-align:center}.link{margin-top:10px;font-size:16px;top:70%;text-align:center}.over{text-transform:uppercase}.tips{margin-top:25px;font-size:16px;text-align:center;padding:0 5px}.usersInform{text-align:center;position:relative;top:100px;}.Firefox .loader div{opacity:1;animation:none}.Firefox .loader1{transform:translate3d(-15%,-50%,0) rotateY(-37deg)}.Firefox .loader2{transform:translate3d(-60%,-50%,0) rotateY(-57deg)}.Firefox .loader3{transform:translate3d(0,-50%,0)}</style>
-
-  <link rel="stylesheet" href="https://swap.online/dist/css/swap.css?v=1.93">
- 
-<link rel="shortcut icon" href="https://staging.swaponline.site/assets/favicon.ico"><link rel="icon" type="image/png" sizes="16x16" href="https://staging.swaponline.site/assets/favicon-16x16.png"><link rel="icon" type="image/png" sizes="32x32" href="https://staging.swaponline.site/assets/favicon-32x32.png"><link rel="manifest" href="https://staging.swaponline.site/assets/manifest.json"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#fff"><meta name="application-name" content="swap.online"><link rel="apple-touch-icon" sizes="57x57" href="https://staging.swaponline.site/assets/apple-touch-icon-57x57.png"><link rel="apple-touch-icon" sizes="60x60" href="https://staging.swaponline.site/assets/apple-touch-icon-60x60.png"><link rel="apple-touch-icon" sizes="72x72" href="https://staging.swaponline.site/assets/apple-touch-icon-72x72.png"><link rel="apple-touch-icon" sizes="76x76" href="https://staging.swaponline.site/assets/apple-touch-icon-76x76.png"><link rel="apple-touch-icon" sizes="114x114" href="https://staging.swaponline.site/assets/apple-touch-icon-114x114.png"><link rel="apple-touch-icon" sizes="120x120" href="https://staging.swaponline.site/assets/apple-touch-icon-120x120.png"><link rel="apple-touch-icon" sizes="144x144" href="https://staging.swaponline.site/assets/apple-touch-icon-144x144.png"><link rel="apple-touch-icon" sizes="152x152" href="https://staging.swaponline.site/assets/apple-touch-icon-152x152.png"><link rel="apple-touch-icon" sizes="167x167" href="https://staging.swaponline.site/assets/apple-touch-icon-167x167.png"><link rel="apple-touch-icon" sizes="180x180" href="https://staging.swaponline.site/assets/apple-touch-icon-180x180.png"><link rel="apple-touch-icon" sizes="1024x1024" href="https://staging.swaponline.site/assets/apple-touch-icon-1024x1024.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="swap.online"><link rel="apple-touch-startup-image" media="(device-width: 320px) and (device-height: 480px) and (-webkit-device-pixel-ratio: 1)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-320x460.png"><link rel="apple-touch-startup-image" media="(device-width: 320px) and (device-height: 480px) and (-webkit-device-pixel-ratio: 2)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-640x920.png"><link rel="apple-touch-startup-image" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-640x1096.png"><link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-750x1294.png"><link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 736px) and (orientation: landscape) and (-webkit-device-pixel-ratio: 3)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-1182x2208.png"><link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 736px) and (orientation: portrait) and (-webkit-device-pixel-ratio: 3)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-1242x2148.png"><link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (orientation: landscape) and (-webkit-device-pixel-ratio: 1)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-748x1024.png"><link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (orientation: portrait) and (-webkit-device-pixel-ratio: 1)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-768x1004.png"><link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (orientation: landscape) and (-webkit-device-pixel-ratio: 2)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-1496x2048.png"><link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (orientation: portrait) and (-webkit-device-pixel-ratio: 2)" href="https://staging.swaponline.site/assets/apple-touch-startup-image-1536x2008.png"><link rel="icon" type="image/png" sizes="228x228" href="https://staging.swaponline.site/assets/coast-228x228.png"><meta name="msapplication-TileColor" content="#fff"><meta name="msapplication-TileImage" content="https://staging.swaponline.site/assets/mstile-144x144.png"><meta name="msapplication-config" content="https://staging.swaponline.site/assets/browserconfig.xml"><link rel="yandex-tableau-widget" href="https://staging.swaponline.site/assets/yandex-browser-manifest.json"><link href="https://staging.swaponline.site/app.624ce6.css" rel="stylesheet"></head>
+  <meta name="description" content="Technical reference for the swap.online source copy.">
+  <title>swap.online source reference</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; background: #0d1117; color: #e6edf3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #f0b849; text-underline-offset: 3px; }
+    a:hover { color: #ffd479; }
+    header, main, footer { max-width: 1000px; margin: auto; padding: 0 26px; }
+    header { padding-top: 80px; padding-bottom: 50px; border-bottom: 1px solid #30363d; }
+    .eyebrow { color: #f0b849; font-size: .82rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); line-height: 1.06; letter-spacing: -.04em; margin: 14px 0 18px; }
+    .lead { color: #c9d1d9; font-size: 1.18rem; max-width: 730px; }
+    main { padding-top: 42px; padding-bottom: 54px; }
+    section { border-bottom: 1px solid #30363d; padding: 20px 0 28px; }
+    h2 { font-size: 1.4rem; margin: 0 0 10px; }
+    p { margin: 8px 0 0; }
+    ul { padding-left: 1.3em; margin: 12px 0 0; }
+    li + li { margin-top: 8px; }
+    code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .92em; color: #f0b849; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button { border: 1px solid #f0b849; padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 650; }
+    .button.primary { background: #f0b849; color: #151515; }
+    footer { color: #8b949e; padding-bottom: 42px; font-size: .92rem; }
+  </style>
+</head>
 <body>
-  
-  <div class="starter-modal d-none" id="starter-modal">
-    <div class="container">
-     <div class="starter-modal-container d-flex flex-column h-100 justify-content-around">
-       <div class="text-center mb-4 mt-4 position-relative">
-        <span class="swap-wait-loading" id="swap-wait-loading">
-          <div class="swap-ellipsis"><div></div><div></div><div></div><div></div></div>
-          <span id="swap-loading-text">Loading... It may take one minute (next time it will be faster)</span>
-        </span>
-       </div>
-     </div>
+  <header>
+    <div class="eyebrow">Source reference</div>
+    <h1>swap.online exchange source</h1>
+    <p class="lead">A technical reference for the multi-currency wallet and exchange codebase. This page documents the source snapshot; it does not run a wallet or exchange.</p>
+    <div class="actions">
+      <a class="button primary" href="https://github.com/shah77pc/swap-online-exchange-reference#readme">Read the technical README</a>
+      <a class="button" href="https://github.com/shah77pc/swap-online-exchange-reference">Browse source</a>
     </div>
-  </div>
-
-  <div id="root">
-  <!-- Loader before any JS -->
-    <div class="overlay">
-      <div class="center">
-        <div class="loader">
-          <div class="loader1"></div>
-          <div class="loader2"></div>
-          <div class="loader3"></div>
-        </div>
-        <div id="beforeJSTip" class="tips">
-          Do not forget to save your private keys!
-        </div>
-      </div>
-      <div id="usersInform" class="usersInform">
-
-      </div>
-    </div>
-    <script>
-      var advice = document.getElementById('beforeJSTip');
-
-      if (window.location.pathname.split('/')[1] === 'ru') {
-        advice.innerText = 'Не забудьте сохранить свои приватные ключи от кошелька!';
-      }
-
-      var information = document.getElementById('usersInform');
-
-      if (window.location.pathname.split('/')[1] === 'ru' && localStorage.length === 0) {
-        information.innerText = 'Генерация приватных ключей для вашего мультивалютного кошелька прямо сейчас, \n то может занять одну минуту';
-      }
-
-      if(localStorage.length === 0) {
-        console.log(window.location.pathname.split('/')[1] === 'ru')
-        information.innerText = window.location.pathname.split('/')[1] !== 'ru'
-          ? 'Please wait while the application is loading,\n it may take one minute...'
-          : 'Пожалуйста подождите пока приложение запускается,\n это не займет больше минуты...';
-      }
-
-
-      var styleKostilFirefox = document.createElement('style');
-
-      styleKostilFirefox.innerHTML = ".loader div{animation: none;opacity:1;}.loader1{transform:translate3d(-15%,-50%,0) rotateY(-37deg)}.loader2{transform:translate3d(-60%,-50%,0) rotateY(-57deg)}.loader3{transform:translate3d(0,-50%,0)}"
-      document.body.appendChild(styleKostilFirefox);
-
-    </script>
-    <script>window.prerenderReady = false;</script>
-  <!-- /Loader before any JS -->
-  </div>
-  <div id="portal"></div>
-  
-  <script src="https://swap.online/dist/js/swap.js?ver=1.93"></script>
-
-<script type="text/javascript" src="https://staging.swaponline.site/vendor.624ce6.js"></script><script type="text/javascript" src="https://staging.swaponline.site/app.624ce6.js"></script></body>
+  </header>
+  <main>
+    <section>
+      <h2>How the source is organized</h2>
+      <ul>
+        <li><code>src/front</code> contains the browser interface and client configuration.</li>
+        <li><code>src/core</code> contains swap protocol, flows, orders, authentication, and tests.</li>
+        <li><code>src/bot</code> contains automated order and price workflows.</li>
+        <li><code>webpack</code>, <code>tests</code>, and <code>docs</code> contain build tooling, test source, and upstream documentation.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Running it locally</h2>
+      <p>The upstream <a href="https://github.com/shah77pc/swap-online-exchange-reference/blob/master/docs/INSTALLATION.md">installation guide</a> specifies Node.js 14 and a testnet development command. This legacy snapshot may need compatibility work. Networked swap behavior and mainnet use are not verified here.</p>
+    </section>
+    <section>
+      <h2>Origin and limits</h2>
+      <p>Original code and documentation are credited to <a href="https://github.com/swaponline/MultiCurrencyWallet">swap.online</a> under the <a href="https://github.com/shah77pc/swap-online-exchange-reference/blob/master/LICENSE">MIT license</a>. The old Pages build depended on unavailable external assets, so this page replaces that broken shell with a source guide.</p>
+    </section>
+  </main>
+  <footer>Reference copy. No wallet, exchange service, or blockchain connection runs on this page.</footer>
+</body>
 </html>
